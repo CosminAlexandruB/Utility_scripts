@@ -8,17 +8,16 @@ import time
 import paramiko
 import pyvisa
 # --- PSU ---
-RESOURCE = "TCPIP::172.23.60.81::INSTR"
+RESOURCE = "TCPIP::ip.ip.ip.ip::INSTR"
 VOLTAGE_V = 24.0
 CURRENT_A = 1.4
 CHANNEL = 3
 # --- Target board ---
-SSH_HOST = "172.29.8.224"
-SSH_USER = "root"
+SSH_HOST = "ip.ip.ip.ip"
+SSH_USER = "user"
 SSH_PASSWORD = "123456"
 FLASH_CMD = (
-    "cwprelay_flash -i rst_eth2 -d 0 -m FF:FF:FF:FF:FF:FF "
-    "-f ./cwp_relaya_r6908_trunk_dirty_1786721019.bit"
+    "script_call"
 )
 BOOT_WAIT_S = 10
 KILL_WAIT_MIN_S = 5
